@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>COMBO SÁCH ÔN HÈ LỚP 1 (Lên Lớp 2)</title>
+  
+  <!-- FONT CHỮ THÂN THIỆN ĐỌC TRÊN DI ĐỘNG -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- TAILWIND CSS CDN DỄ DÀNG LOADING TRUY CẬP -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Quicksand', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              primary: '#059669',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    .carousel-container {
+      scrollbar-width: none; /* Firefox */
+    }
+    .carousel-container::-webkit-scrollbar {
+      display: none; /* Safari/Chrome */
+    }
+    /* Hiệu ứng nhịp đập cho các nút Call to Action nổi bật */
+    @keyframes pulse-custom {
+      0%, 100% { transform: scale(1); box-shadow: 0 4px 15px rgba(251, 191, 36, 0.4); }
+      50% { transform: scale(1.03); box-shadow: 0 10px 25px rgba(251, 191, 36, 0.7); }
+    }
+    .btn-pulse {
+      animation: pulse-custom 2s infinite ease-in-out;
+    }
+    /* Đảm bảo khung xem trước được căn giữa thanh thoát và tối ưu cao nhất trên mọi điện thoại */
+    body {
+      background-color: #f3f4f6;
+    }
+    .main-mobile-wrapper {
+      max-width: 500px;
+      margin: 0 auto;
+      background-color: #ffffff;
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+      min-height: 100vh;
+    }
+  </style>
+</head>
+<body class="font-sans text-gray-800 antialiased">
+
+  <div class="main-mobile-wrapper flex flex-col relative pb-20">
+
+    <!-- ========================================== -->
+    <!-- 0 - THANH THÔNG BÁO ƯU ĐÃI ĐẦU TRANG -->
+    <!-- ========================================== -->
+    <div id="announcement-bar" class="text-center py-2 px-4 shadow-sm font-bold text-xs sm:text-sm tracking-wide z-10 sticky top-0" 
+         style="background-color: #ef4444; color: #ffffff;">
+      <!-- BẠN CÓ THỂ CHỈNH SỬA DÀNH CHO KHUYẾN MÃI DƯỚI ĐÂY -->
+      <span class="inline-block animate-bounce">🔥 ƯU ĐÃI ĐỘC QUYỀN HÔM NAY - GIẢM GIÁ 50% + MIỄN PHÍ SHIP TOÀN QUỐC 🔥</span>
+    </div>
+
+
+    <!-- ========================================== -->
+    <!-- 1 - ẢNH BANNER ĐẦU TRANG (Khung 1:1) -->
+    <!-- ========================================== -->
+    <div class="w-full aspect-square overflow-hidden relative border-b border-gray-100">
+      <!-- BẠN CÓ THỂ THAY ĐỔI HÌNH ẢNH BANNER CHÍNH BẰNG CÁCH DÁN LINK Ở THẺ src DƯỚI ĐÂY -->
+      <img src="https://6a38e65767012f040a072c7b.imgix.net/40K.png?w=2000&h=2000" alt="Banner Combo Sách Ôn Hè Lớp 1 QBooks" class="w-full h-full object-cover object-center" />
+      <div class="absolute bottom-3 left-3 bg-red-600 text-white font-bold text-xs px-3 py-1 rounded-full uppercase tracking-wider shadow-md">
+        Khuyến mãi cực hời
+      </div>
+    </div>
+
+
+    <!-- ========================================== -->
+    <!-- 2 - SLIDER 10 ẢNH SẢN PHẨM KHÁCH HÀNG THAM KHẢO (Khung 1:1) -->
+    <!-- ========================================== -->
+    <div class="bg-gray-50 py-4 px-3 border-b border-gray-100">
+      <div class="text-center mb-2">
+        <span class="text-xs bg-emerald-100 text-emerald-800 font-bold px-2.5 py-0.5 rounded-full">Bộ sưu tập hình ảnh (10 ảnh sách chân thực)</span>
+        <p class="text-[11px] text-gray-400 mt-1">Ấn mũi tên hoặc vuột để chuyển đổi xem chi tiết</p>
+      </div>
+      
+      <div class="relative w-full aspect-square overflow-hidden rounded-2xl shadow-sm border border-gray-200">
+        <!-- Khung chứa ảnh trượt -->
+        <div id="carousel-track" class="flex w-full h-full transition-transform duration-300 ease-out">
+          
+          <div class="carousel-item min-w-full h-full flex items-center justify-center bg-gray-50 flex-shrink-0 transition-transform duration-300" style="transform: translateX(0%);" data-index="0">
+            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&q=80&w=600" alt="Sách ôn hè 1" class="w-full h-full object-cover rounded-2xl" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=600'"/>
+          </div>
+          <div class="carousel-item min-w-full h-full flex items-center justify-center bg-gray-50 flex-shrink-0 transition-transform duration-300" style="transform: translateX(0%);" data-index="1">
+            <img src="https://images.unsplash.com/photo-1543002588-bfa74002ed7e?auto=format&fit=crop&q=80&w=600" alt="Sách ôn hè 2" class="w-full h-full object-cover rounded-2xl" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=600'"/>
+          </div>
+          <div class="carousel-item min-w-full h-full flex items-center justify-center bg-gray-50 flex-shrink-0 transition-transform duration-300" style="transform: translateX(0%);" data-index="2">
+            <img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&q=80&w=600" alt="Sách ôn hè 3" class="w-full h-full object-cover rounded-2xl" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=600'"/>
+          </div>
+          <div class="carousel-item min-w-full h-full flex items-center justify-center bg-gray-50 flex-shrink-0 transition-transform duration-300" style="transform: translateX(0%);" data-index="3">
+            <img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&q=80&w=600" alt="Sách ôn hè 4" class="w-full h-full object-cover rounded-2xl" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=600'"/>
+          </div>
+          <div class="carousel-item min-w-full h-full flex items-center justify-center bg-gray-50 flex-shrink-0 transition-transform duration-300" style="transform: translateX(0%);" data-index="4">
+            <img src="https://images.unsplash.com/photo-1510070112810-d4e9a46d9e91?auto=format&fit=crop&q=80&w=600" alt="Sách ôn hè 5" class="w-full h-full object-cover rounded-2xl" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=600'"/>
+          </div>
+          <div class="carousel-item min-w-full h-full flex items-center justify-center bg-gray-50 flex-shrink-0 transition-transform duration-300" style="transform: translateX(0%);" data-index="5">
+            <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&q=80&w=600" alt="Sách ôn hè 6" class="w-full h-full object-cover rounded-2xl" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=600'"/>
+          </div>
+          <div class="carousel-item min-w-full h-full flex items-center justify-center bg-gray-50 flex-shrink-0 transition-transform duration-300" style="transform: translateX(0%);" data-index="6">
+            <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&q=80&w=600" alt="Sách ôn hè 7" class="w-full h-full object-cover rounded-2xl" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=600'"/>
+          </div>
+          <div class="carousel-item min-w-full h-full flex items-center justify-center bg-gray-50 flex-shrink-0 transition-transform duration-300" style="transform: translateX(0%);" data-index="7">
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&q=80&w=600" alt="Sách ôn hè 8" class="w-full h-full object-cover rounded-2xl" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=600'"/>
+          </div>
+          <div class="carousel-item min-w-full h-full flex items-center justify-center bg-gray-50 flex-shrink-0 transition-transform duration-300" style="transform: translateX(0%);" data-index="8">
+            <img src="https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&q=80&w=600" alt="Sách ôn hè 9" class="w-full h-full object-cover rounded-2xl" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=600'"/>
+          </div>
+          <div class="carousel-item min-w-full h-full flex items-center justify-center bg-gray-50 flex-shrink-0 transition-transform duration-300" style="transform: translateX(0%);" data-index="9">
+            <img src="https://images.unsplash.com/photo-1473642514514-cbd37d67d19a?auto=format&fit=crop&q=80&w=600" alt="Sách ôn hè 10" class="w-full h-full object-cover rounded-2xl" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=600'"/>
+          </div>
+        </div>
+
+        <!-- Mũi tên trái -->
+        <button id="btn-prev" class="absolute left-3 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-white/90 shadow-md text-gray-800 flex items-center justify-center font-bold hover:bg-white active:scale-95 transition-all text-sm z-10" aria-label="Trước">
+          ❮
+        </button>
+        <!-- Mũi tên phải -->
+        <button id="btn-next" class="absolute right-3 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-white/90 shadow-md text-gray-800 flex items-center justify-center font-bold hover:bg-white active:scale-95 transition-all text-sm z-10" aria-label="Sau">
+          ❯
+        </button>
+
+        <!-- Chỉ số trang thái hiện hành (Dưới góc ảnh) -->
+        <span id="carousel-indicator" class="absolute bottom-3 right-3 bg-black/60 text-white rounded-full px-3 py-1 text-xs font-bold">
+          1 / 10
+        </span>
+      </div>
+    </div>
+
+
+    <!-- ========================================== -->
+    <!-- 3 & 4 & 5 & 6 - CHI TIẾT GIÁ BÁN & QUYỀN LỢI ĐỒNG KIỂM -->
+    <!-- ========================================== -->
+    <div class="p-4 flex flex-col gap-3">
+      <!-- 3 - Tên sản phẩm chính -->
+      <div>
+        <h1 class="text-xl sm:text-2xl font-black text-gray-900 tracking-tight leading-tight uppercase" style="color: #059669;">
+          COMBO SÁCH ÔN HÈ LỚP 1 (Lên Lớp 2)
+        </h1>
+        <p class="text-xs text-gray-500 font-medium mt-1 leading-relaxed">Hành trang vững vàng giúp trẻ bứt phá điểm số đầu cấp tiểu học</p>
+      </div>
+
+      <!-- 4 - Đánh giá và lượt bán -->
+      <div class="flex items-center gap-3 border-t border-b border-gray-100 py-2">
+        <div class="flex items-center text-amber-500 font-bold text-sm gap-0.5">
+          <span>★★★★★</span>
+          <span class="text-gray-800 ml-1">(4.9)</span>
+        </div>
+        <span class="text-gray-300 text-xs">|</span>
+        <p class="text-xs text-gray-500">Đã bán <span class="font-bold text-gray-800">8.240</span> bộ</p>
+        <span class="text-gray-300 text-xs">|</span>
+        <p class="text-xs text-emerald-600 font-semibold">Chính hãng 100%</p>
+      </div>
+
+      <!-- 5 - Chương trình khuyến mãi: Giá gốc, Giá Đã Giảm & Tiết Kiệm -->
+      <div class="bg-gradient-to-r from-red-50 to-amber-50 p-3.5 rounded-2xl border border-red-100 flex flex-wrap items-center justify-between gap-2 shadow-sm">
+        <div class="flex flex-col">
+          <span class="text-xs text-gray-500 line-through">Giá cũ gốc: 350.000đ</span>
+          <div class="flex items-baseline gap-2">
+            <span class="text-2xl font-black text-red-600">199.000đ</span>
+            <span class="bg-red-600 text-white text-[10px] font-black px-2 py-0.5 rounded-md uppercase tracking-wide">
+              -43%
+            </span>
+          </div>
+        </div>
+        <div class="text-right">
+          <p class="text-xs text-emerald-700 font-bold bg-emerald-100 px-2.5 py-1 rounded-lg">
+            ✓ Tiết kiệm: 151.000đ
+          </p>
+        </div>
+      </div>
+
+      <!-- 6 - Các cam kết của QBooks -->
+      <div class="bg-gray-50 p-3.5 rounded-2xl border border-gray-100 flex flex-col gap-2.5 text-xs text-gray-700">
+        <div class="flex items-center gap-2">
+          <span class="text-emerald-600 font-bold text-sm">🚚</span>
+          <p class="font-semibold">🚚 Miễn phí vận chuyển toàn quốc nhận trong 2-3 ngày</p>
+        </div>
+        <div class="flex items-center gap-2">
+          <span class="text-emerald-600 font-bold text-sm">🛡️</span>
+          <p class="font-semibold">🛡️ Cam kết sản phẩm chính hãng 100% từ NXB QBooks</p>
+        </div>
+        <div class="flex items-center gap-2">
+          <span class="text-emerald-600 font-bold text-sm">🔍</span>
+          <p class="font-semibold">🔍 Được đồng kiểm: Click kiểm tra hàng trước khi thanh toán</p>
+        </div>
+      </div>
+
+      <!-- 7 - NÚT CTA MUA NGAY NỔI BẬT DẪN ĐỜI THANH TOÁN -->
+      <a href="#quick-checkout" class="btn-pulse w-full py-4 text-center text-sm sm:text-base font-black rounded-full block shadow-lg transition-all active:scale-98 uppercase tracking-wide text-gray-900 border-2 border-amber-500"
+         style="background-color: #fbbf24; color: #1e1b4b;">
+        👉 ĐẶT MUA SÁCH NGAY - NHẬN ƯU ĐÃI 43%
+      </a>
+    </div>
+
+
+    <!-- ========================================== -->
+    <!-- 8 & 9 - HAI ẢNH SẢN PHẨM KHÔNG GIAN HỌC ĐẶC BIỆT (Khung 1:1) -->
+    <!-- ========================================== -->
+    <div class="py-4 px-4 flex flex-col gap-4 bg-gray-50">
+      <div class="text-center">
+        <h2 class="text-lg font-bold text-gray-900 uppercase tracking-tight">Chi Tiết Bản Thảo & Bài Tập Trong Sách</h2>
+        <div class="w-12 h-1 bg-amber-500 mx-auto mt-2 rounded"></div>
+      </div>
+      
+      <!-- Ảnh sản phẩm 8 -->
+      <div class="w-full aspect-square overflow-hidden rounded-2xl border border-gray-200 shadow-sm">
+        <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&q=80&w=800" alt="Chi tiết trang sách qbooks 1" class="w-full h-full object-cover" />
+      </div>
+
+      <!-- Ảnh sản phẩm 9 -->
+      <div class="w-full aspect-square overflow-hidden rounded-2xl border border-gray-200 shadow-sm">
+        <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&q=80&w=800" alt="Chi tiết trang sách qbooks 2" class="w-full h-full object-cover" />
+      </div>
+    </div>
+
+
+    <!-- ========================================== -->
+    <!-- 10 & 11 & 12 - TÊN SẢN PHẨM LẶP LẠI & ƯU ĐIỂM VƯỢT TRỘI -->
+    <!-- ========================================== -->
+    <div class="p-4 flex flex-col gap-4">
+      <!-- 10 - Tên lặp lại -->
+      <div class="text-center pt-2">
+        <h2 class="text-lg sm:text-xl font-extrabold text-gray-900 tracking-tight leading-tight uppercase">
+          COMBO SÁCH ÔN HÈ LỚP 1
+        </h2>
+        <p class="text-xs text-gray-500 mt-1 font-semibold">Học mà chơi - Chơi mà học cùng QBooks năm học mới</p>
+        <div class="w-16 h-1 mt-2.5 mx-auto rounded" style="background-color: #059669;"></div>
+      </div>
+
+      <!-- 11 - Những ưu điểm vượt trội -->
+      <div class="bg-emerald-50/50 p-5 rounded-2xl border border-emerald-100 shadow-sm">
+        <h3 class="text-sm font-bold uppercase text-emerald-800 tracking-wide mb-3 flex items-center gap-1.5">
+          💡 Tại sao ba mẹ nên mua ngay hôm nay?
+        </h3>
+        <ul class="flex flex-col gap-3.5">
+          
+          <li class="flex items-start gap-3 text-gray-700 text-[15px] leading-relaxed">
+            <span class="flex-shrink-0 w-6 h-6 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center font-bold text-sm">✓</span>
+            <span>Hệ thống kiến thức chi tiết chuẩn chỉnh theo sát chương trình năm học của Bộ Giáo Dục.</span>
+          </li>
+          <li class="flex items-start gap-3 text-gray-700 text-[15px] leading-relaxed">
+            <span class="flex-shrink-0 w-6 h-6 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center font-bold text-sm">✓</span>
+            <span>Bao gồm hệ thống bài tập phong phú, từ cơ bản bám sát lớp học đến nâng cao rèn tư duy logic toán học.</span>
+          </li>
+          <li class="flex items-start gap-3 text-gray-700 text-[15px] leading-relaxed">
+            <span class="flex-shrink-0 w-6 h-6 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center font-bold text-sm">✓</span>
+            <span>Có video bài giảng quét mã QR tích hợp: Thầy cô trực tiếp chữa chi tiết từng trang sách.</span>
+          </li>
+          <li class="flex items-start gap-3 text-gray-700 text-[15px] leading-relaxed">
+            <span class="flex-shrink-0 w-6 h-6 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center font-bold text-sm">✓</span>
+            <span>Tham gia nhóm kín hỗ trợ học tập 24/7 trên Zalo, Facebook, Fanpage và Youtube đồng hành trọn mùa hè.</span>
+          </li>
+          <li class="flex items-start gap-3 text-gray-700 text-[15px] leading-relaxed">
+            <span class="flex-shrink-0 w-6 h-6 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center font-bold text-sm">✓</span>
+            <span>Bao gồm hơn 10 đề khảo sát mẫu đánh giá năng lực đầu năm hỗ trợ các em tự tin đạt điểm 10 khi tựu trường.</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- 12 - Thông tin mua bán kèm hotline trực tiếp -->
+      <div class="p-4 bg-amber-50/60 rounded-xl border border-dashed border-amber-300 text-center flex flex-col gap-2">
+        <span class="text-sm font-bold text-amber-800">☎️ BẢNG ĐẶT HÀNG TRỰC TIẾP QUA SỐ ĐIỆN THOẠI</span>
+        <p class="text-xs text-gray-700 leading-relaxed">💥 Khuyến mãi đặc biệt: Mua từ 2 bộ giảm thêm 10%, MIỄN PHÍ VẬN CHUYỂN TOÀN QUỐC khi đặt hàng trực tiếp qua Hotline!</p>
+        <div class="mt-1">
+          <a href="tel:0123456789" class="inline-flex items-center gap-2 bg-red-600 hover:bg-red-700 text-white font-black px-6 py-2.5 rounded-full text-base tracking-wider shadow-md hover:shadow-lg transition-all active:scale-95">
+            📞 Hotline: 0123456789
+          </a>
+        </div>
+      </div>
+
+      <!-- 13 - NÚT CTA CHẼ MUA NGAY NỐI BẬT DƯỚI BẢNG TIN -->
+      <a href="#quick-checkout" class="btn-pulse w-full py-4 text-center text-sm sm:text-base font-black rounded-full block shadow-lg transition-all active:scale-98 uppercase tracking-wide text-gray-900 border-2 border-amber-500"
+         style="background-color: #fbbf24; color: #1e1b4b;">
+        👉 ĐẶT MUA SÁCH NGAY - NHẬN ƯU ĐÃI 43%
+      </a>
+    </div>
+
+
+    <!-- ========================================== -->
+    <!-- 14 - VIDEO GIỚI THIỆU LỚP HỌC (Tỉ lệ 9:16) -->
+    <!-- ========================================== -->
+    <div class="py-4 px-4 bg-gray-50 flex flex-col gap-3 border-t border-b border-gray-100">
+      <div class="text-center">
+        <h2 class="text-base font-bold text-gray-900 uppercase tracking-tight">📽️ Video Trực Quan Bài Giảng Thầy Cô</h2>
+        <p class="text-[11px] text-gray-400 mt-1">Con tự quét mã QR xem bài chữa chi tiết sinh động</p>
+      </div>
+
+      <!-- Bộ bọc Video 9:16 -->
+      <div class="relative w-full aspect-[9/16] bg-black rounded-2xl overflow-hidden shadow-lg border border-gray-200">
+        <iframe src="https://www.youtube.com/embed/N-IT-qgwVhY" class="absolute inset-0 w-full h-full" style="border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+    </div>
+
+
+    <!-- ========================================== -->
+    <!-- 15 & 16 - MÔ TẢ CHI TIẾT SÁCH & LỜI TRI ÂN TỪ BAN BIÊN TẬP -->
+    <!-- ========================================== -->
+    <div class="p-4 flex flex-col gap-4">
+      <!-- 15 - Đoạn văn mô tả dài -->
+      <div class="p-1">
+        <h3 class="text-base sm:text-lg font-bold text-gray-900 mb-2 border-l-4 pl-2" style="border-color: #059669;">Thông Tin Đầy Đủ Về Bộ Sách</h3>
+        <p class="text-gray-700 text-sm sm:text-[15px] leading-relaxed text-justify whitespace-pre-line">Bộ Combo Sách Ôn Hè Lớp 1 do đội ngũ QBooks biên soạn kỹ lưỡng là tài liệu quý giá giúp hoàn thiện và củng cố toàn bộ mảng kiến thức cơ bản cho học sinh chuẩn bị bước vào năm học mới. Sách được in màu bắt mắt trên chất liệu giấy chống lóa cao cấp bảo vệ mắt bé. Với phương pháp tiếp cận trực quan sinh động, các chuyên đề Toán và Tiếng Việt bổ ích được chuyển tải qua tranh vẽ dí dỏm, kích thích khả năng tự học tự khám phá của bé trong những ngày hè mà không tạo áp lực học tập nặng nề. Ba mẹ hãy đồng hành cùng các con để có một khởi đầu năm lớp 2 tự tin năng động nhất!</p>
+      </div>
+
+      <!-- 16 - Lời tri ân tác giả -->
+      <div class="bg-gradient-to-br from-indigo-50/70 to-purple-50/70 p-5 rounded-2xl border border-indigo-100/60 shadow-sm mt-2">
+        <h3 class="text-base font-bold text-indigo-900 mb-2 flex items-center gap-1.5">🎓 Lời Tri Ân Từ Đội Ngũ Tác Giả QBooks</h3>
+        <p class="text-gray-600 text-sm italic leading-relaxed text-left">"Kính gửi quý phụ huynh và các em học sinh thân yêu! Đội ngũ thầy cô và tác giả tại Nhà Sách QBooks luôn tâm niệm rằng mỗi trang sách là một nhịp cầu yêu thương dẫn lối tri thức. Chúng tôi đã dốc hết tâm huyết thiết kế bộ sách ôn hè này sao cho gần gũi, cuốn hút và dễ tiếp cận nhất. Sự đồng hành, tin yêu của ba mẹ và nụ cười rạng rỡ của con trẻ khi đón nhận kiến thức chính là món quà và động lực to lớn nhất dành cho chúng tôi. Xin chân thành cảm ơn ba mẹ đã gửi trao niềm tin giáo dục cho QBooks!"</p>
+        <p class="text-right text-xs font-bold text-indigo-950 mt-3">— Đại diện ban biên tập & Chủ biên QBooks</p>
+      </div>
+    </div>
+
+
+    <!-- ========================================== -->
+    <!-- 17 - ĐÁNH GIÁ PHẦN PHẢN HỒI CỦA PHỤ HUYNH HỌC SINH (5 Đánh Giá) -->
+    <!-- ========================================== -->
+    <div class="py-6 px-4 bg-gray-50 flex flex-col gap-4 border-t border-b border-gray-100">
+      <div class="text-center">
+        <h2 class="text-lg font-bold text-gray-900 uppercase">💬 Cảm nhận của Phụ Huynh Học Sinh</h2>
+        <p class="text-xs text-gray-500 mt-1">Hơn 5000+ ba mẹ đã đăng ký và hài lòng trọn vẹn</p>
+        <div class="w-12 h-1 mx-auto mt-2 rounded" style="background-color: #059669;"></div>
+      </div>
+
+      <!-- Danh sách 5 review phụ huynh -->
+      <div class="flex flex-col gap-4">
+        
+        <div class="bg-white p-5 rounded-2xl shadow-sm border border-gray-100 flex flex-col gap-3">
+          <div class="flex items-center gap-3">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=150" alt="Chị Minh Thư" class="w-12 h-12 rounded-full object-cover border-2 border-emerald-500" />
+            <div class="flex-1">
+              <h4 class="font-bold text-gray-800 text-[15px]">Chị Minh Thư</h4>
+              <p class="text-xs text-gray-500">Phụ huynh bé Nhật Nam (Cầu Giấy, Hà Nội)</p>
+            </div>
+            <div class="bg-amber-50 text-amber-600 px-2 py-0.5 rounded text-xs font-bold">
+              ★ 5.0
+            </div>
+          </div>
+          <p class="text-gray-600 text-sm italic leading-relaxed">"Sách in màu đẹp lắm ba mẹ ơi! Giấy dày dặn sờ rất sướng tay, không sợ các con làm bết mực hay lóa mắt. Bé nhà mình rất thích các video quét mã QR, thầy cô giảng vô cùng dễ hiểu, bé cứ tự giác lôi ra tự học mỗi tối luôn."</p>
+          
+          <div class="mt-2 w-full aspect-square max-w-[200px] rounded-xl overflow-hidden self-center border border-gray-100">
+            <img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&q=80&w=300" alt="Ảnh feedback của phụ huynh" class="w-full h-full object-cover" />
+          </div>
+          <div class="text-[11px] text-gray-400 text-right mt-1">Hôm qua</div>
+        </div>
+        <div class="bg-white p-5 rounded-2xl shadow-sm border border-gray-100 flex flex-col gap-3">
+          <div class="flex items-center gap-3">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=150" alt="Anh Hoàng Bách" class="w-12 h-12 rounded-full object-cover border-2 border-emerald-500" />
+            <div class="flex-1">
+              <h4 class="font-bold text-gray-800 text-[15px]">Anh Hoàng Bách</h4>
+              <p class="text-xs text-gray-500">Phụ huynh bé Tuấn Kiệt (Quận 3, TP.HCM)</p>
+            </div>
+            <div class="bg-amber-50 text-amber-600 px-2 py-0.5 rounded text-xs font-bold">
+              ★ 5.0
+            </div>
+          </div>
+          <p class="text-gray-600 text-sm italic leading-relaxed">"Đúng cam kết hàng chính hãng, đóng gói chuyển phát nhanh chỉ 2 ngày là nhận được rồi. Sách có chia bài tập từ dễ đến khó rất khoa học, phần nâng cao giúp con tư duy toán cực kỳ tốt. Khuyên chân thành ba mẹ nên mua combo hè này."</p>
+          
+          <div class="mt-2 w-full aspect-square max-w-[200px] rounded-xl overflow-hidden self-center border border-gray-100">
+            <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&q=80&w=300" alt="Ảnh feedback của phụ huynh" class="w-full h-full object-cover" />
+          </div>
+          <div class="text-[11px] text-gray-400 text-right mt-1">3 ngày trước</div>
+        </div>
+        <div class="bg-white p-5 rounded-2xl shadow-sm border border-gray-100 flex flex-col gap-3">
+          <div class="flex items-center gap-3">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=150" alt="Cô Thanh Mai" class="w-12 h-12 rounded-full object-cover border-2 border-emerald-500" />
+            <div class="flex-1">
+              <h4 class="font-bold text-gray-800 text-[15px]">Cô Thanh Mai</h4>
+              <p class="text-xs text-gray-500">Phụ huynh bé Vy Anh (Ngô Quyền, Hải Phòng)</p>
+            </div>
+            <div class="bg-amber-50 text-amber-600 px-2 py-0.5 rounded text-xs font-bold">
+              ★ 5.0
+            </div>
+          </div>
+          <p class="text-gray-600 text-sm italic leading-relaxed">"Rất yên tâm vì có nhóm Zalo hỗ trợ. Có câu nào con chưa làm được, mình chụp ảnh gửi lên nhóm là luôn được thầy cô trợ giảng giải đáp cặn kẽ hướng dẫn tận tình. Dịch vụ chăm sóc khách hàng của QBooks quá tuyệt vời!"</p>
+          
+          <div class="mt-2 w-full aspect-square max-w-[200px] rounded-xl overflow-hidden self-center border border-gray-100">
+            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&q=80&w=300" alt="Ảnh feedback của phụ huynh" class="w-full h-full object-cover" />
+          </div>
+          <div class="text-[11px] text-gray-400 text-right mt-1">1 tuần trước</div>
+        </div>
+        <div class="bg-white p-5 rounded-2xl shadow-sm border border-gray-100 flex flex-col gap-3">
+          <div class="flex items-center gap-3">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=150" alt="Anh Quốc Bảo" class="w-12 h-12 rounded-full object-cover border-2 border-emerald-500" />
+            <div class="flex-1">
+              <h4 class="font-bold text-gray-800 text-[15px]">Anh Quốc Bảo</h4>
+              <p class="text-xs text-gray-500">Phụ huynh bé Minh Đăng (Hải Châu, Đà Nẵng)</p>
+            </div>
+            <div class="bg-amber-50 text-amber-600 px-2 py-0.5 rounded text-xs font-bold">
+              ★ 5.0
+            </div>
+          </div>
+          <p class="text-gray-600 text-sm italic leading-relaxed">"Lúc nhận được kiểm tra sách xong mới trả tiền đúng như chính sách đồng kiểm. Sách chuẩn lắm, màu sắc tươi vui phù hợp lứa tuổi lớp 1 lên lớp 2. Thằng bé nhà tôi rất siêng mở đề khảo sát ra tự ôn luyện."</p>
+          
+          <div class="mt-2 w-full aspect-square max-w-[200px] rounded-xl overflow-hidden self-center border border-gray-100">
+            <img src="https://images.unsplash.com/photo-1510070112810-d4e9a46d9e91?auto=format&fit=crop&q=80&w=300" alt="Ảnh feedback của phụ huynh" class="w-full h-full object-cover" />
+          </div>
+          <div class="text-[11px] text-gray-400 text-right mt-1">1 tuần trước</div>
+        </div>
+        <div class="bg-white p-5 rounded-2xl shadow-sm border border-gray-100 flex flex-col gap-3">
+          <div class="flex items-center gap-3">
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&q=80&w=150" alt="Chị Ngọc Diệp" class="w-12 h-12 rounded-full object-cover border-2 border-emerald-500" />
+            <div class="flex-1">
+              <h4 class="font-bold text-gray-800 text-[15px]">Chị Ngọc Diệp</h4>
+              <p class="text-xs text-gray-500">Phụ huynh bé Khánh Vân (Thương Tín, Hà Tây)</p>
+            </div>
+            <div class="bg-amber-50 text-amber-600 px-2 py-0.5 rounded text-xs font-bold">
+              ★ 5.0
+            </div>
+          </div>
+          <p class="text-gray-600 text-sm italic leading-relaxed">"Mua đúng dịp ưu đãi giảm giá 43% tiết kiệm được kha khá. Sách bổ ích vô cùng, con vừa chơi vừa ôn tập không lo quên kiến thức cũ khi vào năm học chính thức. Sẽ tiếp tục mua sách lớp 2 ủng hộ QBooks."</p>
+          
+          <div class="mt-2 w-full aspect-square max-w-[200px] rounded-xl overflow-hidden self-center border border-gray-100">
+            <img src="https://images.unsplash.com/photo-1473642514514-cbd37d67d19a?auto=format&fit=crop&q=80&w=300" alt="Ảnh feedback của phụ huynh" class="w-full h-full object-cover" />
+          </div>
+          <div class="text-[11px] text-gray-400 text-right mt-1">2 tuần trước</div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- ========================================== -->
+    <!-- 18 - VIDEO HIGHLIGHTS 2 (Tỉ lệ 9:16) -->
+    <!-- ========================================== -->
+    <div class="py-4 px-4 bg-white flex flex-col gap-3">
+      <div class="text-center">
+        <h2 class="text-base font-bold text-gray-900 uppercase">📺 Trải Nghiệm Bé Học Tập Thực Tế</h2>
+      </div>
+
+      <!-- Khung Video 9:16 -->
+      <div class="relative w-full aspect-[9/16] bg-black rounded-2xl overflow-hidden shadow-lg border border-gray-200">
+        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" class="absolute inset-0 w-full h-full" style="border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+    </div>
+
+
+    <!-- ========================================== -->
+    <!-- 19 - MỤC THANH TOÁN / ĐĂNG KÝ NHANH CHÓNG -->
+    <!-- ========================================== -->
+    <div id="quick-checkout" class="p-4 bg-amber-50/10 border-t-2 border-b-2 border-amber-200/60 my-4">
+      <div class="bg-indigo-950 text-white p-5 rounded-2xl shadow-md border border-indigo-900 flex flex-col gap-4 relative overflow-hidden">
+        
+        <!-- Banner gấp gáp trên form -->
+        <div class="absolute -right-16 -top-16 w-32 h-32 bg-amber-400 rotate-45 flex items-end justify-center pb-2 z-0">
+          <span class="text-[9px] font-black text-indigo-950 tracking-wider uppercase select-none">HOT</span>
+        </div>
+
+        <div class="text-center z-10">
+          <h2 class="text-base sm:text-lg font-bold tracking-tight uppercase text-amber-300">
+            ⚡ ĐĂNG KÝ HÔM NAY ĐỂ SỞ HỮU TRỌN BỘ COMBO KHỞI ĐẦU TỰ TIN
+          </h2>
+          <p class="text-[11px] text-indigo-200 mt-1">Xin vui lòng để lại thông tin chính xác để nhân viên QBooks hỗ trợ ship sớm nhất!</p>
+        </div>
+
+        <!-- Đồng hồ đếm ngược -->
+        <div class="bg-indigo-900/80 rounded-xl p-3 border border-indigo-700 flex flex-col items-center justify-center gap-1.5 text-center">
+          <span class="text-xs text-indigo-200 font-semibold uppercase tracking-wider">⚡ Thời gian ưu đãi còn lại</span>
+          <div class="flex items-center gap-2 font-mono text-2xl font-black text-amber-400">
+            <span id="hours-left">00</span><span class="text-indigo-400">:</span>
+            <span id="minutes-left">60</span><span class="text-indigo-400">:</span>
+            <span id="seconds-left">00</span>
+          </div>
+          <span id="countdown-expired-msg" class="text-[11px] text-red-300 hidden font-bold">⚠️ Hết thời gian ưu đãi! Hệ thống chuẩn bị khôi phục giá gốc. Hãy bấm Đặt Hàng nhanh chóng để giữ ưu đãi!</span>
+        </div>
+
+        <!-- FORM ĐẶT MUA -->
+        <form id="order-form" class="flex flex-col gap-3.5 z-10 mt-1 text-gray-800">
+          <!-- Họ tên -->
+          <div class="flex flex-col gap-1">
+            <label class="text-xs font-bold text-white uppercase tracking-wide">Họ và Tên phụ huynh *</label>
+            <input type="text" id="cust-name" required placeholder="Ví dụ: Nguyễn Văn A" class="w-full bg-white border border-gray-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-amber-400 transition-all font-semibold" />
+          </div>
+
+          <!-- SĐT -->
+          <div class="flex flex-col gap-1">
+            <label class="text-xs font-bold text-white uppercase tracking-wide">Số điện thoại nhận sách *</label>
+            <input type="tel" id="cust-phone" required pattern="[0-9]{9,11}" placeholder="Ví dụ: 0987654321" class="w-full bg-white border border-gray-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-amber-400 transition-all font-semibold" />
+          </div>
+
+          <!-- Địa chỉ -->
+          <div class="flex flex-col gap-1">
+            <label class="text-xs font-bold text-white uppercase tracking-wide">Địa chỉ nhận sách chi tiết *</label>
+            <input type="text" id="cust-address" required placeholder="Số nhà, Tên đường, Phường/Xã, Quận/Huyện" class="w-full bg-white border border-gray-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-amber-400 transition-all font-semibold" />
+          </div>
+
+          <!-- Lựa chọn bộ sách/Combo -->
+          <div class="flex flex-col gap-1">
+            <label class="text-xs font-bold text-white uppercase tracking-wide">Chọn Bộ Combo Đăng Ký *</label>
+            <select id="cust-combo" class="w-full bg-white border border-gray-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-amber-400 transition-all font-semibold">
+              
+            <option value="Combo Sách Ôn Hè Lớp 1 (Toán + Tiếng Việt + File Bài Giảng) - 199.000đ" selected>Combo Sách Ôn Hè Lớp 1 (Toán + Tiếng Việt + File Bài Giảng) - 199.000đ</option>
+            <option value="Combo Sách Ôn Hè Lớp 1 + Sách Bài Tập Phát Triển Tư Duy Toán - 289.000đ" >Combo Sách Ôn Hè Lớp 1 + Sách Bài Tập Phát Triển Tư Duy Toán - 289.000đ</option>
+            <option value="Trọn Bộ Toàn Diện Hè Lớp 1-2 + Bộ Đề Thi Khảo Sát - 349.000đ" >Trọn Bộ Toàn Diện Hè Lớp 1-2 + Bộ Đề Thi Khảo Sát - 349.000đ</option>
+            </select>
+          </div>
+
+          <!-- Ghi chú -->
+          <div class="flex flex-col gap-1">
+            <label class="text-xs font-bold text-white uppercase tracking-wide">Ghi chú giao hàng (Nếu có)</label>
+            <input type="text" id="cust-note" placeholder="Ví dụ: Giao giờ hành chính, gọi trước khi giao..." class="w-full bg-white border border-gray-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-amber-400 transition-all font-semibold" />
+          </div>
+
+          <!-- Nhắc nhở Giá Trị Toàn Cầu -->
+          <div class="bg-indigo-900 border border-indigo-700/60 rounded-xl p-3 flex justify-between items-center mt-1">
+            <span class="text-xs font-semibold text-white">💰 Tổng số tiền thanh toán:</span>
+            <div class="text-right">
+              <span class="text-xs text-indigo-300 line-through opacity-80">350.000đ</span>
+              <p class="text-lg font-black text-amber-400 tracking-tight">199.000đ</p>
+            </div>
+          </div>
+
+          <!-- NÚT ĐẶT HÀNG -->
+          <button type="submit" id="submit-btn" class="w-full py-3.5 bg-amber-400 hover:bg-amber-500 font-bold rounded-lg text-sm transition-all text-indigo-950 flex items-center justify-center gap-2 shadow-lg tracking-wide uppercase active:scale-98">
+            <svg class="w-4 h-4 fill-current inline" viewBox="0 0 24 24"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"></path></svg>
+            Bấm Xác Nhận Giao Bộ Sách Ôn Hè!
+          </button>
+        </form>
+
+        <p class="text-[10px] text-indigo-200/70 text-center -mt-1 select-none">
+          🔒 Thông tin của ba mẹ được mã hóa bảo mật tuyệt đối. Cam kết không rò rỉ dữ liệu.
+        </p>
+
+      </div>
+    </div>
+
+
+    <!-- ========================================== -->
+    <!-- 20 - CHÂN TRANG FOOTER CHÍNH THỨC -->
+    <!-- ========================================== -->
+    <footer class="bg-gray-900 text-gray-400 pt-8 pb-12 px-5 text-xs border-t border-gray-800 flex flex-col gap-4">
+      <div class="flex flex-col gap-1.5">
+        <h3 class="text-white text-sm font-black uppercase tracking-wider">CÔNG TY TÁCH VÀ THIẾT BỊ GIÁO DỤC QBOOKS</h3>
+        <p class="text-amber-400 font-bold leading-relaxed text-[13px]">💡 Điện thoại Hotline liên hệ gấp: 1900.8888.99</p>
+      </div>
+
+      <div class="w-full border-t border-gray-800 my-1"></div>
+
+      <div class="flex flex-col gap-2 leading-relaxed">
+        <p class="font-medium text-gray-300">✓ Chính gốc và Độc quyền phân phối sách chuẩn - Bản quyền và sở hữu trí tuệ thuộc về NXB QBooks toàn quốc.</p>
+        <p class="text-gray-400">Văn phòng QBooks: 192/173/66 P. Lê Trọng Tấn, Khương Mai, Thanh Xuân, Hà Nội</p>
+      </div>
+
+      <div class="w-full border-t border-gray-800 my-1"></div>
+
+      <div class="text-center font-semibold text-[10px] text-gray-500 mt-2 flex flex-col gap-1.5">
+        <p>© 2026 QBooks. Tất cả các quyền được bảo lưu.</p>
+        <p class="text-emerald-500">Giao diện đã tối ưu hóa 100% Mobile Ready.</p>
+      </div>
+    </footer>
+
+  </div>
+
+
+  <!-- ========================================== -->
+  <!-- MODAL BÁO CÁO THÀNH CÔNG ĐẶT HÀNG -->
+  <!-- ========================================== -->
+  <div id="success-modal" class="fixed inset-0 bg-black/60 backdrop-blur-sm z-50 flex items-center justify-center p-4 hidden">
+    <div class="bg-white rounded-3xl max-w-sm w-full p-6 shadow-2xl border border-emerald-100 flex flex-col items-center gap-4 animate-scale-in text-center relative overflow-hidden">
+      <!-- Decor Background confetti -->
+      <div class="absolute -top-12 -left-12 w-24 h-24 bg-emerald-100/40 rounded-full"></div>
+      <div class="absolute -bottom-12 -right-12 w-24 h-24 bg-amber-100/40 rounded-full"></div>
+
+      <span class="text-5xl mt-2">🎉</span>
+      
+      <div>
+        <h3 class="text-lg font-black text-emerald-600 uppercase">ĐẶT HÀNG THÀNH CÔNG</h3>
+        <p class="text-xs text-gray-500 mt-1">Cảm ơn ba mẹ đã đặt niềm tin vào QBooks!</p>
+      </div>
+
+      <div class="bg-gray-50 p-4 rounded-xl border border-gray-100 w-full text-left text-xs flex flex-col gap-2 text-gray-700">
+        <p>👤 <span class="font-semibold">Họ tên:</span> <span id="modal-cust-name" class="font-bold text-gray-900">...</span></p>
+        <p>📞 <span class="font-semibold">Số điện thoại:</span> <span id="modal-cust-phone" class="font-bold text-gray-900">...</span></p>
+        <p>📍 <span class="font-semibold">Địa chỉ giao:</span> <span id="modal-cust-address" class="text-gray-900 font-semibold">...</span></p>
+        <p>📦 <span class="font-semibold">Sách đã chọn:</span> <span id="modal-cust-combo" class="text-emerald-700 font-bold">...</span></p>
+        <p>🚚 <span class="font-semibold">Hình thức vận chuyển:</span> Miễn Phí Giao Hàng Toàn Quốc</p>
+      </div>
+
+      <p class="text-xs text-gray-500 leading-relaxed italic">
+        Nhân viên tư vấn QBooks sẽ chủ động gọi điện báo thời gian ship cụ thể trong vòng vài tiếng tới. Ba mẹ vui lòng chú ý điện thoại nhé!
+      </p>
+
+      <button id="close-modal-btn" class="w-full py-3 bg-emerald-600 hover:bg-emerald-700 text-white font-bold rounded-xl text-xs transition-all active:scale-95 shadow-md">
+        XÁC NHẬN & ĐÓNG
+      </button>
+    </div>
+  </div>
+
+
+  <!-- ========================================== -->
+  <!-- JAVASCRIPT ĐIỀU KHIỂN LANDINGPAGE -->
+  <!-- ========================================== -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      
+      // ----------------------------------------------------
+      // 1. CHỨC NĂNG IMAGE CAROUSEL (Dòng 10 ảnh sản phẩm)
+      // ----------------------------------------------------
+      const carouselTrack = document.getElementById("carousel-track");
+      const prevBtn = document.getElementById("btn-prev");
+      const nextBtn = document.getElementById("btn-next");
+      const indicator = document.getElementById("carousel-indicator");
+      
+      let currentIndex = 0;
+      const totalImages = 10;
+
+      const updateCarousel = () => {
+        const translatePercent = -currentIndex * 100;
+        const items = carouselTrack.querySelectorAll(".carousel-item");
+        items.forEach(item => {
+          item.style.transform = "translateX(" + translatePercent + "%)";
+        });
+        indicator.textContent = (currentIndex + 1) + " / " + totalImages;
+      };
+
+      prevBtn.addEventListener("click", (e) => {
+        e.preventDefault();
+        currentIndex = (currentIndex - 1 + totalImages) % totalImages;
+        updateCarousel();
+      });
+
+      nextBtn.addEventListener("click", (e) => {
+        e.preventDefault();
+        currentIndex = (currentIndex + 1) % totalImages;
+        updateCarousel();
+      });
+
+      // Swipe Gestures for Mobile users on image banner
+      let touchStartX = 0;
+      let touchEndX = 0;
+      carouselTrack.addEventListener("touchstart", (e) => {
+        touchStartX = e.changedTouches[0].screenX;
+      }, { passive: true });
+
+      carouselTrack.addEventListener("touchend", (e) => {
+        touchEndX = e.changedTouches[0].screenX;
+        const diff = touchStartX - touchEndX;
+        if (Math.abs(diff) > 40) {
+          if (diff > 0) {
+            // swipe left -> next
+            currentIndex = (currentIndex + 1) % totalImages;
+          } else {
+            // swipe right -> prev
+            currentIndex = (currentIndex - 1 + totalImages) % totalImages;
+          }
+          updateCarousel();
+        }
+      }, { passive: true });
+
+
+      // ----------------------------------------------------
+      // 2. CHỨC NĂNG ĐỒNG HỒ ĐẾM NGƯỢC (COUNTDOWN TIMER)
+      // ----------------------------------------------------
+      let durationSeconds = 3600;
+      const hoursElem = document.getElementById("hours-left");
+      const minutesElem = document.getElementById("minutes-left");
+      const secondsElem = document.getElementById("seconds-left");
+      const expiredMsg = document.getElementById("countdown-expired-msg");
+
+      const timer = setInterval(() => {
+        if (durationSeconds <= 0) {
+          expiredMsg.classList.remove("hidden");
+          // Loop countdown to maintain urgency
+          durationSeconds = 3600;
+        }
+
+        const h = Math.floor(durationSeconds / 3600);
+        const m = Math.floor((durationSeconds % 3600) / 60);
+        const s = durationSeconds % 60;
+
+        hoursElem.textContent = String(h).padStart(2, '0');
+        minutesElem.textContent = String(m).padStart(2, '0');
+        secondsElem.textContent = String(s).padStart(2, '0');
+
+        durationSeconds--;
+      }, 1000);
+
+
+      // ----------------------------------------------------
+      // 3. ĐỒNG BỘ FORM VỚI GOOGLE SHEET HOẶC MÔ PHỎNG
+      // ----------------------------------------------------
+      const orderForm = document.getElementById("order-form");
+      const successModal = document.getElementById("success-modal");
+      const closeModalBtn = document.getElementById("close-modal-btn");
+      const googleSheetUrl = "https://script.google.com/macros/s/AKfycbwtuSORuGOnqfroNCGXrX78fPb83M4n-TFxGA7A_L0FdSwCI8wyVU3I9mTAOArD-oldEw/exec";
+
+      orderForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+
+        const name = document.getElementById("cust-name").value.trim();
+        const phone = document.getElementById("cust-phone").value.trim();
+        const address = document.getElementById("cust-address").value.trim();
+        const combo = document.getElementById("cust-combo").value;
+        const note = document.getElementById("cust-note").value.trim();
+
+        // 1. Điền vào thông tin Modal báo cáo
+        document.getElementById("modal-cust-name").textContent = name;
+        document.getElementById("modal-cust-phone").textContent = phone;
+        document.getElementById("modal-cust-address").textContent = address;
+        document.getElementById("modal-cust-combo").textContent = combo;
+
+        // 2. Kiểm tra nếu có Webhook Google sheet thì trigger AJAX fetch
+        if (googleSheetUrl && googleSheetUrl.startsWith("http")) {
+          const payload = {
+            fullName: name,
+            phoneNumber: phone,
+            address: address,
+            selectedCombo: combo,
+            note: note,
+            price: "199000đ",
+            timestamp: new Date().toLocaleString("vi-VN")
+          };
+
+          // Post to Google Sheet URL (usually requires JSON representation or searchParams depending on configuration)
+          fetch(googleSheetUrl, {
+            method: "POST",
+            mode: "no-cors", // Standard AppScript bypass mode
+            headers: {
+              "Content-Type": "application/json"
+            },
+            body: JSON.stringify(payload)
+          })
+          .then(() => {
+            console.log("Dữ liệu tự động đẩy lên Google Sheet thành công!");
+          })
+          .catch((err) => {
+            console.error("Gửi không thành công nhưng đơn hàng vẫn ghi hóa đơn:", err);
+          });
+        } else {
+          console.log("Mô phỏng: Đặt hàng nội bộ (Ba mẹ chưa truyền link script Google Sheet). Thích hợp chạy thử.");
+        }
+
+        // Hiển thị modal thành công
+        successModal.classList.remove("hidden");
+      });
+
+      // Đóng modal rực rỡ
+      closeModalBtn.addEventListener("click", () => {
+        successModal.classList.add("hidden");
+        orderForm.reset();
+      });
+
+    });
+  </script>
+</body>
+</html>
